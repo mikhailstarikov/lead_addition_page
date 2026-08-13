@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CRM - Добавление лида</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="container">
+        <h1>Добавление лида</h1>
+        
+        <form id="leadForm" class="form">
+            <div class="field">
+                <label>Имя клиента *</label>
+                <input type="text" id="name" required>
+            </div>
+            
+            <div class="field">
+                <label>Телефон *</label>
+                <input type="tel" id="phone" required>
+            </div>
+            
+            <div class="row">
+                <div class="field">
+                    <label>Источник лида</label>
+                    <select id="source">
+                        <option value="Холодный">Холодный</option>
+                        <option value="Тёплый">Тёплый</option>
+                    </select>
+                </div>
+                
+                <div class="field">
+                    <label>Ответственный</label>
+                    <select id="owner">
+                        <option value="Лидоруб">Лидоруб</option>
+                        <option value="МОП">МОП</option>
+                    </select>
+                </div>
+            </div>
+            
+            <div class="field">
+                <label>Этап сделки</label>
+                <select id="stage">
+                    <option value="Новый лид">Новый лид</option>
+                    <option value="Квалифицирован">Квалифицирован</option>
+                    <option value="Назначена консультация">Назначена консультация</option>
+                    <option value="Отказ">Отказ</option>
+                </select>
+            </div>
+            
+            <div class="field checkbox">
+                <label>
+                    <input type="checkbox" id="tzRequested">
+                    Запрошено ТЗ
+                </label>
+            </div>
+            
+            <div id="error" class="error" style="display:none;"></div>
+            
+            <button type="submit" class="btn">Сохранить</button>
+        </form>
+        
+        <h2>Лиды <span id="count">0</span></h2>
+        <div id="leadsList"></div>
+    </div>
+    
+    <script src="app.js"></script>
+</body>
+</html>

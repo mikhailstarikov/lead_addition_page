@@ -1,0 +1,36 @@
+# === Кэш Python и инструменты тестирования/линтеров ===
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.pytest_cache/
+.ruff_cache/
+
+# === Виртуальное окружение (Python venv) ===
+venv/
+.venv/
+env/
+ENV/
+
+# === Базы данных (SQLite) ===
+# Скрываем локальную БД, чтобы она не затиралась на GitHub
+*.db
+*.sqlite3
+
+# === Специфика редактора VS Code ===
+.vscode/
+!.vscode/settings.json
+!.vscode/tasks.json
+!.vscode/launch.json
+
+# === Файлы операционной системы Windows ===
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+$RECYCLE.BIN/
+*.lnk
+
+# === Логи и переменные окружения (Секреты) ===
+*.log
+.env
+.env.local
