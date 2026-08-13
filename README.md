@@ -3,6 +3,11 @@
 Простая веб-форма добавления лида с сохранением в SQLite.  
 Бэкенд — Python + Flask, фронтенд — чистый HTML/CSS/JS.
 
+## Скриншоты
+
+![Главное окно](screenshots/site_crm_for_leads.png)
+![Главное окно](screenshots/terminal.png)
+
 ## 🚀 Быстрый старт
 
 ### 1. Требования
